@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-dt0vji.cnkitawin.online/sitemap.xml
